@@ -4,7 +4,7 @@ class Solution {
         int emptyBottles = numBottles;
         while(emptyBottles >= numExchange){
             ans += emptyBottles/numExchange;
-            System.out.println(ans);
+            // System.out.println(ans);
             emptyBottles = emptyBottles/numExchange + emptyBottles%numExchange;
         }
         return ans;
