@@ -45,6 +45,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0292-nim-game](https://github.com/salmonangelo/Leethub/tree/master/0292-nim-game) |
 | [1518-water-bottles](https://github.com/salmonangelo/Leethub/tree/master/1518-water-bottles) |
 | [1688-count-of-matches-in-tournament](https://github.com/salmonangelo/Leethub/tree/master/1688-count-of-matches-in-tournament) |
+| [2582-pass-the-pillow](https://github.com/salmonangelo/Leethub/tree/master/2582-pass-the-pillow) |
 ## Brainteaser
 |  |
 | ------- |
@@ -70,4 +71,5 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [1518-water-bottles](https://github.com/salmonangelo/Leethub/tree/master/1518-water-bottles) |
 | [1688-count-of-matches-in-tournament](https://github.com/salmonangelo/Leethub/tree/master/1688-count-of-matches-in-tournament) |
+| [2582-pass-the-pillow](https://github.com/salmonangelo/Leethub/tree/master/2582-pass-the-pillow) |
 <!---LeetCode Topics End-->
