@@ -43,6 +43,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0292-nim-game](https://github.com/salmonangelo/Leethub/tree/master/0292-nim-game) |
+| [1518-water-bottles](https://github.com/salmonangelo/Leethub/tree/master/1518-water-bottles) |
 ## Brainteaser
 |  |
 | ------- |
@@ -63,4 +64,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0292-nim-game](https://github.com/salmonangelo/Leethub/tree/master/0292-nim-game) |
+## Simulation
+|  |
+| ------- |
+| [1518-water-bottles](https://github.com/salmonangelo/Leethub/tree/master/1518-water-bottles) |
 <!---LeetCode Topics End-->
