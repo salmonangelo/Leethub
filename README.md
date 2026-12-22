@@ -6,6 +6,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0108-convert-sorted-array-to-binary-search-tree](https://github.com/salmonangelo/Leethub/tree/master/0108-convert-sorted-array-to-binary-search-tree) |
 | [0944-delete-columns-to-make-sorted](https://github.com/salmonangelo/Leethub/tree/master/0944-delete-columns-to-make-sorted) |
+| [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/salmonangelo/Leethub/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
 ## String
 |  |
 | ------- |
@@ -46,6 +47,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1518-water-bottles](https://github.com/salmonangelo/Leethub/tree/master/1518-water-bottles) |
 | [1688-count-of-matches-in-tournament](https://github.com/salmonangelo/Leethub/tree/master/1688-count-of-matches-in-tournament) |
 | [2582-pass-the-pillow](https://github.com/salmonangelo/Leethub/tree/master/2582-pass-the-pillow) |
+| [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/salmonangelo/Leethub/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
 ## Brainteaser
 |  |
 | ------- |
