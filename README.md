@@ -11,6 +11,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0944-delete-columns-to-make-sorted](https://github.com/salmonangelo/Leethub/tree/master/0944-delete-columns-to-make-sorted) |
+| [3760-maximum-substrings-with-distinct-start](https://github.com/salmonangelo/Leethub/tree/master/3760-maximum-substrings-with-distinct-start) |
 | [3794-reverse-string-prefix](https://github.com/salmonangelo/Leethub/tree/master/3794-reverse-string-prefix) |
 ## Longest Increasing Subsequence
 |  |
@@ -74,4 +75,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1518-water-bottles](https://github.com/salmonangelo/Leethub/tree/master/1518-water-bottles) |
 | [1688-count-of-matches-in-tournament](https://github.com/salmonangelo/Leethub/tree/master/1688-count-of-matches-in-tournament) |
 | [2582-pass-the-pillow](https://github.com/salmonangelo/Leethub/tree/master/2582-pass-the-pillow) |
+## Hash Table
+|  |
+| ------- |
+| [3760-maximum-substrings-with-distinct-start](https://github.com/salmonangelo/Leethub/tree/master/3760-maximum-substrings-with-distinct-start) |
 <!---LeetCode Topics End-->
