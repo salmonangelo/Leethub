@@ -11,6 +11,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0944-delete-columns-to-make-sorted](https://github.com/salmonangelo/Leethub/tree/master/0944-delete-columns-to-make-sorted) |
+| [1221-split-a-string-in-balanced-strings](https://github.com/salmonangelo/Leethub/tree/master/1221-split-a-string-in-balanced-strings) |
 | [3760-maximum-substrings-with-distinct-start](https://github.com/salmonangelo/Leethub/tree/master/3760-maximum-substrings-with-distinct-start) |
 | [3794-reverse-string-prefix](https://github.com/salmonangelo/Leethub/tree/master/3794-reverse-string-prefix) |
 ## Longest Increasing Subsequence
@@ -79,4 +80,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [3760-maximum-substrings-with-distinct-start](https://github.com/salmonangelo/Leethub/tree/master/3760-maximum-substrings-with-distinct-start) |
+## Greedy
+|  |
+| ------- |
+| [1221-split-a-string-in-balanced-strings](https://github.com/salmonangelo/Leethub/tree/master/1221-split-a-string-in-balanced-strings) |
+## Counting
+|  |
+| ------- |
+| [1221-split-a-string-in-balanced-strings](https://github.com/salmonangelo/Leethub/tree/master/1221-split-a-string-in-balanced-strings) |
 <!---LeetCode Topics End-->
