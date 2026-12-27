@@ -6,12 +6,14 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0108-convert-sorted-array-to-binary-search-tree](https://github.com/salmonangelo/Leethub/tree/master/0108-convert-sorted-array-to-binary-search-tree) |
 | [0944-delete-columns-to-make-sorted](https://github.com/salmonangelo/Leethub/tree/master/0944-delete-columns-to-make-sorted) |
+| [2108-find-first-palindromic-string-in-the-array](https://github.com/salmonangelo/Leethub/tree/master/2108-find-first-palindromic-string-in-the-array) |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/salmonangelo/Leethub/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
 ## String
 |  |
 | ------- |
 | [0944-delete-columns-to-make-sorted](https://github.com/salmonangelo/Leethub/tree/master/0944-delete-columns-to-make-sorted) |
 | [1221-split-a-string-in-balanced-strings](https://github.com/salmonangelo/Leethub/tree/master/1221-split-a-string-in-balanced-strings) |
+| [2108-find-first-palindromic-string-in-the-array](https://github.com/salmonangelo/Leethub/tree/master/2108-find-first-palindromic-string-in-the-array) |
 | [3760-maximum-substrings-with-distinct-start](https://github.com/salmonangelo/Leethub/tree/master/3760-maximum-substrings-with-distinct-start) |
 | [3794-reverse-string-prefix](https://github.com/salmonangelo/Leethub/tree/master/3794-reverse-string-prefix) |
 ## Longest Increasing Subsequence
@@ -41,6 +43,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Two Pointers
 |  |
 | ------- |
+| [2108-find-first-palindromic-string-in-the-array](https://github.com/salmonangelo/Leethub/tree/master/2108-find-first-palindromic-string-in-the-array) |
 | [3794-reverse-string-prefix](https://github.com/salmonangelo/Leethub/tree/master/3794-reverse-string-prefix) |
 ## Math
 |  |
